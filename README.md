@@ -44,3 +44,5 @@ I enjoy learning new technologies, solving problems, and contributing to collabo
 ### 📫 Connect With Me
 
 - GitHub: [@oshintathagat31-lang](https://github.com/oshintathagat31-lang)
+- linkedin: www.linkedin.com/in/oshin-tathagat31
+- Gmail: oshintathagat31@gmail.com
