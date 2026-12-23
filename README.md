@@ -32,6 +32,9 @@ I enjoy learning new technologies, solving problems, and contributing to collabo
 - Enhanced college directory filters and linked hackathon information.
 - Worked with FastAPI, PostgreSQL, SQLAlchemy, and Pytest.
 - [View Repository](https://github.com/HackathonRadarFinder/hackathonrdarfinder)
+- **Merged Contributions:**
+- [College Directory API Enhancements – PR #234](https://github.com/HackathonRadarFinder/hackathonrdarfinder/pull/234)
+- [College Directory Performance Optimization – PR #269](https://github.com/HackathonRadarFinder/hackathonrdarfinder/pull/269)
 
 ### 💻 Areas of Interest
 
