@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi there! 👋 I'm Oshin
 
-<!--
-**oshintathagat31-lang/oshintathagat31-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | AI/ML Enthusiast | Backend Development
 
-Here are some ideas to get you started:
+I'm interested in building practical applications using Python, Artificial Intelligence, Machine Learning, and Backend Technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, solving problems, and contributing to collaborative software development projects.
+
+### 🛠️ Technical Skills
+
+- **Languages:** Python, SQL
+- **AI/ML:** Prompt Engineering, Machine Learning, NLP, Scikit-learn
+- **Backend:** FastAPI, REST APIs, SQLAlchemy
+- **Database:** PostgreSQL
+- **Tools:** Git, GitHub, Docker, Pytest
+- **Other:** Streamlit, Pandas, Data Preprocessing
+
+### 🚀 Featured Projects
+
+**1. AI India Travel Planner**
+- AI-powered travel planning application.
+- Personalized itineraries and recommendations using prompt engineering.
+- [View Project](https://github.com/oshintathagat31-lang/AI-India-Travel-Planner-)
+
+**2. SMS Spam Classifier**
+- Machine learning-based SMS spam detection system.
+- Uses Python, NLP, TF-IDF, and Scikit-learn.
+- [View Project](https://github.com/oshintathagat31-lang/SMS-Spam-Classifier)
+
+**3. Hackathon Radar Finder**
+- Contributed to backend API development.
+- Enhanced college directory filters and linked hackathon information.
+- Worked with FastAPI, PostgreSQL, SQLAlchemy, and Pytest.
+- [View Repository](https://github.com/HackathonRadarFinder/hackathonrdarfinder)
+
+### 💻 Areas of Interest
+
+- Python Development
+- Artificial Intelligence & Machine Learning
+- Backend Development
+- API Development
+- Problem Solving
+
+### 📫 Connect With Me
+
+- GitHub: [@oshintathagat31-lang](https://github.com/oshintathagat31-lang)
